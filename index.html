@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+
+<h1>MathGenie</h1>
+
+<div class="menu">
+    
+    <button onclick="showSection('age')">Age Finder</button>
+    <button onclick="showSection('flames')">FLAMES</button>
+</div>
+
+
+
+<!-- AGE CALCULATOR -->
+<div id="age" class="section hidden">
+    <h2>Age Calculator</h2>
+    <label>Enter Date of Birth:</label>
+    <input type="date" id="dob">
+    <br><br>
+    <button onclick="calculateAge()">Find Age</button>
+    <p id="ageResult"></p>
+</div>
+
+<!-- FLAMES GAME -->
+<div id="flames" class="section hidden">
+    <h2>FLAMES Game</h2>
+    <input type="text" id="name1" placeholder="Your Name">
+    <input type="text" id="name2" placeholder="Partner Name">
+    <br><br>
+    <button onclick="playFlames()">Check Relationship</button>
+    <p id="flamesResult"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

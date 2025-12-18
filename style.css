@@ -1,0 +1,25 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    background: #e07ac7;
+    background-image: url("moon.jpg");
+}
+
+.menu button {
+    padding: 10px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+.section {
+    margin-top: 20px;
+}
+
+.hidden {
+    display: none;
+}
+
+input {
+    padding: 8px;
+    margin: 5px;
+}
